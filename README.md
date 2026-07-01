@@ -99,3 +99,17 @@ The project prints
 ## Dataset Citation
 
 PhysioNet/CinC Challenge 2016
+
+## Results
+
+precision    recall  f1-score   support
+
+           0       1.00      0.75      0.86         4
+           1       0.75      1.00      0.86         3
+
+    accuracy                           0.86         7
+   macro avg       0.88      0.88      0.86         7
+weighted avg       0.89      0.86      0.86         7
+
+
+AUC: 0.8333333333333334
