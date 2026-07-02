@@ -51,7 +51,7 @@ heart-sound-classification/
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/heart-sound-classification.git
+git clone https://github.com/Mahsa-Banad/heart-sound-classification.git
 
 cd heart-sound-classification
 
